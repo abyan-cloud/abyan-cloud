@@ -1,4 +1,3 @@
-```markdown
 <p align="center">
   <img src="./assets/profile-banner.svg" width="100%" alt="Build with curiosity">
 </p>
@@ -91,4 +90,3 @@ Target Kelulusan: 2027
 <p align="center">
   <i>Building, learning, and improving one project at a time.</i>
 </p>
-```
