@@ -5,7 +5,7 @@
 <h1 align="center">Muhammad Abyan Riugha</h1>
 
 <p align="center">
-  <b>Web Developer · Siswa RPL di SMK Taruna Bhakti</b>
+  <b>Web Developer · Software Engineering Student</b>
 </p>
 
 <p align="center">
@@ -18,72 +18,46 @@
 
 ## Tentang Saya
 
-Saya adalah siswa Rekayasa Perangkat Lunak yang berfokus pada pengembangan aplikasi web, mulai dari frontend hingga backend. Saya senang membangun aplikasi yang fungsional dan memahami bagaimana setiap bagian sistem bekerja bersama.
+Saya senang mengubah ide praktis menjadi aplikasi web yang fungsional dan bermanfaat bagi penggunanya. Berfokus pada pengembangan frontend, backend, dan pengalaman pengguna.
 
-- **Fokus:** Web Development (frontend, backend, dan UI/UX)
-- **Pendekatan:** Belajar melalui pengembangan proyek, eksperimen, dan iterasi.
-- **Pendidikan:** Rekayasa Perangkat Lunak, SMK Taruna Bhakti.
+- **Focus:** Web Development, Frontend, Backend, and UI/UX.
+- **Currently exploring:** Web technologies and application architecture.
 
-## Pengalaman
-
-### Kominfo ASTIK
-**Praktik Kerja Lapangan · Juli 2026 – Januari 2027**
-
-- Mengembangkan Microsite RW KITA secara menyeluruh, mencakup frontend, backend, dan database.
-- Melakukan QA testing pada aplikasi dan website.
-- Mengidentifikasi serta mencatat bug dan menyusun laporan pengujian.
-- Berkolaborasi dalam proses evaluasi dan pengembangan aplikasi.
-
-## Proyek Pilihan
-
-### [RW KITA](https://github.com/abyan-cloud/MicroSite-RW-KITA)
-**Proyek PKL · Repository Private**
-
-Microsite informasi dan administrasi masyarakat tingkat RW dengan sistem pengelolaan berdasarkan peran Admin, Pengurus, dan Warga. Dikembangkan selama praktik kerja lapangan di Kominfo ASTIK.
-
-`Next.js` `Express.js` `MySQL` `JavaScript`
+## Proyek Unggulan
 
 ### [StagePass](https://github.com/abyan-cloud/StagePass)
-**Personal Project · Dalam Pengembangan**
-
-Platform tiket acara berbasis web yang mencakup pencarian acara, pemesanan tiket, pengelolaan tiket, dan integrasi pembayaran.
-
-Dikembangkan dengan bantuan AI dalam proses perencanaan, implementasi, debugging, dan iterasi.
+Platform tiket acara berbasis web untuk pencarian acara, pemesanan, dan manajemen tiket.
 
 `Next.js` `TypeScript` `Express.js` `MySQL` `Midtrans`
 
-### [Personal Portfolio](https://github.com/abyan-cloud/my-portofolio)
-**Personal Project**
+### RW KITA
+Microsite informasi dan administrasi masyarakat tingkat RW dengan sistem pengelolaan berdasarkan peran Admin, Pengurus, dan Warga.
 
-Website portfolio pribadi untuk menampilkan proyek, pengalaman, dan perkembangan kemampuan teknis.
+`Next.js` `Express.js` `MySQL` `JavaScript`
+
+### [Personal Portfolio](https://github.com/abyan-cloud/my-portofolio)
+Website portfolio pribadi untuk menampilkan proyek dan informasi profesional.
 
 `Next.js` `React` `Tailwind CSS` `Motion`
 
 ### Sistem Pelaporan Masyarakat
-
-Sistem pelaporan masyarakat yang dikembangkan dalam tiga bagian aplikasi:
+Sistem pelaporan masyarakat yang dikembangkan dalam tiga bagian aplikasi.
 
 [Frontend](https://github.com/abyan-cloud/Sistem-Laporan-Masyarakat-Frontend) · [Backend](https://github.com/abyan-cloud/Sistem-Laporan-Masyarakat-Backend) · [Mobile](https://github.com/abyan-cloud/Sistem-Laporan-Masyarakat-Mobile)
 
 `TypeScript` `JavaScript`
 
-## Kemampuan Teknis
+---
 
-| Kategori | Teknologi |
+## Tech Stack
+
+| Category | Technologies |
 |:--|:--|
-| Bahasa | TypeScript, JavaScript, HTML, CSS |
+| Languages | TypeScript, JavaScript, HTML, CSS |
 | Frontend | Next.js, React, Tailwind CSS |
 | Backend | Node.js, Express.js |
 | Database | MySQL |
 | Tools | Git, GitHub, npm |
-
-## Pendidikan
-
-**SMK TARUNA BHAKTI**
-
-Rekayasa Perangkat Lunak (RPL)
-
-Target Kelulusan: 2027
 
 ---
 
